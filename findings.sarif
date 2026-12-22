@@ -34,6 +34,39 @@
           }
         }
       ]
+    },
+    {
+      "tool": {
+        "driver": {
+          "name": "NewTool",
+          "informationUri": "https://example.com"
+        }
+      },
+      "results": [
+        {
+          "ruleId": "sample/NEW_TOOL",
+          "level": "warning",
+          "message": {
+            "text": "Toy finding NEW_TOOL"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "src/Sample.java"
+                },
+                "region": {
+                  "startLine": 8,
+                  "startColumn": 1
+                }
+              }
+            }
+          ],
+          "partialFingerprints": {
+            "primaryLocationLineHash": "NEW_TOOL:1"
+          }
+        }
+      ]
     }
   ]
 }
