@@ -9,31 +9,7 @@
           "informationUri": "https://example.com"
         }
       },
-      "results": [
-        {
-          "ruleId": "sample/OLD_FINDING",
-          "level": "warning",
-          "message": {
-            "text": "Toy finding OLD_FINDING"
-          },
-          "locations": [
-            {
-              "physicalLocation": {
-                "artifactLocation": {
-                  "uri": "src/Other.java"
-                },
-                "region": {
-                  "startLine": 14,
-                  "startColumn": 1
-                }
-              }
-            }
-          ],
-          "partialFingerprints": {
-            "primaryLocationLineHash": "OLD_FINDING:1"
-          }
-        }
-      ]
+      "results": []
     }
   ]
 }
