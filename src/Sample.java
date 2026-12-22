@@ -4,7 +4,7 @@ public class Sample {
 
     public int first(int a) {
         int total = a;
-        total += 1;
+        total += 10;
         total += 2;
         total += 3;
         return total;
