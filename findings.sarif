@@ -32,6 +32,30 @@
           "partialFingerprints": {
             "primaryLocationLineHash": "OLD_FINDING:1"
           }
+        },
+        {
+          "ruleId": "sample/WHOLE_METHOD",
+          "level": "warning",
+          "message": {
+            "text": "Toy finding WHOLE_METHOD"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "src/Sample.java"
+                },
+                "region": {
+                  "startLine": 25,
+                  "startColumn": 1,
+                  "endLine": 35
+                }
+              }
+            }
+          ],
+          "partialFingerprints": {
+            "primaryLocationLineHash": "WHOLE_METHOD:1"
+          }
         }
       ]
     }
