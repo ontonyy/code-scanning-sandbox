@@ -32,6 +32,29 @@
           "partialFingerprints": {
             "primaryLocationLineHash": "OLD_FINDING:1"
           }
+        },
+        {
+          "ruleId": "sample/NOTE_LEVEL",
+          "level": "note",
+          "message": {
+            "text": "Toy finding NOTE_LEVEL"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "src/Sample.java"
+                },
+                "region": {
+                  "startLine": 8,
+                  "startColumn": 1
+                }
+              }
+            }
+          ],
+          "partialFingerprints": {
+            "primaryLocationLineHash": "NOTE_LEVEL:1"
+          }
         }
       ]
     }
