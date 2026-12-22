@@ -1,1 +1,1 @@
-Throwaway test of GitHub code scanning. Delete after use.
+Base for the new tool case.
