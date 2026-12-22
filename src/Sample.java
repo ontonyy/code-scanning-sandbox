@@ -27,7 +27,7 @@ public class Sample {
         result *= 2;
         result *= 3;
         result *= 4;
-        result *= 5;
+        result *= 50;
         result *= 6;
         result *= 7;
         result *= 8;
