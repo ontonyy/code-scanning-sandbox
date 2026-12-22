@@ -22,6 +22,8 @@ public class Sample {
         return 3;
     }
 
+    private int added;
+
     public int last(int b) {
         int result = b;
         result *= 2;
