@@ -32,6 +32,29 @@
           "partialFingerprints": {
             "primaryLocationLineHash": "OLD_FINDING:1"
           }
+        },
+        {
+          "ruleId": "sample/CONTEXT_LINE",
+          "level": "warning",
+          "message": {
+            "text": "Toy finding CONTEXT_LINE"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "src/Sample.java"
+                },
+                "region": {
+                  "startLine": 9,
+                  "startColumn": 1
+                }
+              }
+            }
+          ],
+          "partialFingerprints": {
+            "primaryLocationLineHash": "CONTEXT_LINE:1"
+          }
         }
       ]
     }
