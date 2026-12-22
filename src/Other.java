@@ -1,6 +1,9 @@
 package sample;
 
 public class Other {
+    // one
+    // two
+    // three
 
     public int one() {
         return 1;
