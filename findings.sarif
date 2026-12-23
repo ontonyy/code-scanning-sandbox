@@ -32,6 +32,29 @@
           "partialFingerprints": {
             "primaryLocationLineHash": "OLD_FINDING:1"
           }
+        },
+        {
+          "ruleId": "sample/TEST_FILE",
+          "level": "warning",
+          "message": {
+            "text": "Toy finding TEST_FILE"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "src/test/java/sample/SampleTest.java"
+                },
+                "region": {
+                  "startLine": 6,
+                  "startColumn": 1
+                }
+              }
+            }
+          ],
+          "partialFingerprints": {
+            "primaryLocationLineHash": "TEST_FILE:1"
+          }
         }
       ]
     }
